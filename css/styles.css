@@ -1,0 +1,13 @@
+/* Change cursor to point on hover */
+svg:hover{
+    cursor: pointer;
+}
+
+/* #rect-overlay{
+
+}
+
+svg:active #rect-overlay{
+
+} */
+
